@@ -1,1 +1,233 @@
-<h1> Hola mundo </h1>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sitio Retro Completo - Una sola página</title>
+
+<style>
+/* --- Estilos Generales --- */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0f4ff;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #0033cc, #0099ff);
+    padding: 20px;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    text-align: right;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h1, h2, h3 {
+    color: #003399;
+}
+
+section {
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    box-shadow: 0 0 10px #aaa;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+/* --- Artículos --- */
+.articulo-card {
+    border: 1px solid #d0d0d0;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.articulo-card h3 {
+    margin-top: 0;
+    color: #0066cc;
+}
+
+/* --- Blog --- */
+.post {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+/* --- Contacto --- */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #666;
+    font-size: 16px;
+}
+
+button {
+    background: #003399;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+}
+button:hover {
+    background: #0055dd;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#articulos">Artículos</a>
+        <a href="#blog">Blog</a>
+        <a href="#quienes">Quiénes somos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<!-- ======================= INICIO ======================= -->
+<section id="inicio">
+    <h1>Bienvenido a Nuestro Sitio Web Retro</h1>
+    <p>
+        Este sitio está diseñado siguiendo el estilo clásico de las páginas antiguas:
+        navegación simple, colores vibrantes y estructura directa. 
+    </p>
+
+    <h2>¿Qué encontrarás aquí?</h2>
+    <ul>
+        <li>🎁 Artículos únicos a la venta</li>
+        <li>📰 Publicaciones de blog</li>
+        <li>👥 Nuestra historia y equipo</li>
+        <li>📩 Formulario de contacto</li>
+    </ul>
+
+    <p>
+        ¡Gracias por visitarnos y disfrutar esta experiencia retro!  
+    </p>
+</section>
+
+<!-- ======================= ARTÍCULOS ======================= -->
+<section id="articulos">
+    <h1>Artículos a la Venta</h1>
+    <p>Productos seleccionados especialmente para los amantes de lo vintage.</p>
+
+    <div class="articulo-card">
+        <h3>Reloj Vintage</h3>
+        <p>Reloj de pared estilo retro, ideal para coleccionistas y decoración temática.</p>
+        <strong>Precio: $45 USD</strong>
+    </div>
+
+    <div class="articulo-card">
+        <h3>Cámara Fotográfica 1998</h3>
+        <p>Cámara retro totalmente funcional. Popular entre fotógrafos clásicos.</p>
+        <strong>Precio: $120 USD</strong>
+    </div>
+
+    <div class="articulo-card">
+        <h3>Teléfono Fijo Antiguo</h3>
+        <p>Modelo restaurado con piezas originales. Una verdadera pieza histórica.</p>
+        <strong>Precio: $85 USD</strong>
+    </div>
+</section>
+
+<!-- ======================= BLOG ======================= -->
+<section id="blog">
+    <h1>Blog Retro</h1>
+
+    <div class="post">
+        <h2>La nostalgia del diseño web antiguo</h2>
+        <p>
+            El diseño web antiguo tenía un encanto especial: colores fuertes, estética
+            simple y navegación básica. Hoy exploramos cómo ese estilo sigue vivo.
+        </p>
+    </div>
+
+    <div class="post">
+        <h2>¿Por qué coleccionar artículos vintage?</h2>
+        <p>
+            La cultura vintage está más viva que nunca. Los objetos traen historia,
+            carácter y un valor único. Te contamos por qué son tan apreciados.
+        </p>
+    </div>
+
+    <div class="post">
+        <h2>Top 5 artículos retro más buscados</h2>
+        <p>
+            Desde cámaras analógicas hasta consolas antiguas, estos son los objetos más
+            codiciados por coleccionistas este año.
+        </p>
+    </div>
+</section>
+
+<!-- ======================= QUIÉNES SOMOS ======================= -->
+<section id="quienes">
+    <h1>Quiénes Somos</h1>
+    <p>
+        Somos una tienda dedicada a preservar artículos retro desde el año 2010, promoviendo
+        su belleza, valor histórico y cultural.
+    </p>
+
+    <h2>Misión</h2>
+    <p>Preservar objetos del pasado y compartir su historia con nuevas generaciones.</p>
+
+    <h2>Visión</h2>
+    <p>Ser líderes en la venta y restauración de objetos vintage a nivel internacional.</p>
+
+    <h2>Equipo</h2>
+    <ul>
+        <li><strong>Carlos López</strong> — Fundador</li>
+        <li><strong>Ana Torres</strong> — Restauradora</li>
+        <li><strong>Javier Ruiz</strong> — Curador e Investigador</li>
+        <li><strong>María Gómez</strong> — Atención al cliente</li>
+    </ul>
+</section>
+
+<!-- ======================= CONTACTO ======================= -->
+<section id="contacto">
+    <h1>Contacto</h1>
+    <p>Escríbenos tus consultas completando este formulario.</p>
+
+    <form onsubmit="alert('Formulario enviado ✔️'); return false;">
+        <label>Nombre:</label>
+        <input type="text" required>
+
+        <label>Correo electrónico:</label>
+        <input type="email" required>
+
+        <label>Mensaje:</label>
+        <textarea rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+</body>
+</html>
